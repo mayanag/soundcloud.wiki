@@ -8,6 +8,9 @@
 | `session_token`  | string      | not null, unique, indexed     |
 | `created_at`     | date        | not null                      |
 | `updated_at`     | date        | not null                      |
+* index on username, unique: true
+* index on email, unique: true
+* index on session_token, unique: true
 
 ## `tracks`
 | column name      | data type   | details                         | 
@@ -24,5 +27,15 @@
 | `id`             | integer     | not null, unique, primary key   |
 | `user_id`        | integer     | not null, indexed, foreign key  |
 | `track_id`       | integer     | not null, indexed, foreign key  |
+| `created_at`     | date        | not null                        |
+| `updated_at`     | date        | not null                        | 
+
+## `comments`
+| column name      | data type   | details                         | 
+| -----------      | ----------- | -----------                     |  
+| `id`             | integer     | not null, unique, primary key   |
+| `user_id`        | integer     | not null, indexed, foreign key  |
+| `track_id`       | integer     | not null, indexed, foreign key  |
+| `body`           | text        | not null, unique, primary key   |
 | `created_at`     | date        | not null                        |
 | `updated_at`     | date        | not null                        | 
