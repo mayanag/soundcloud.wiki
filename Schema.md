@@ -22,7 +22,7 @@
 | column name      | data type   | details                         | 
 | -----------      | ----------- | -----------                     |  
 | `id`             | integer     | not null, unique, primary key   |
-| `artist_id`      | integer     | not null, indexed, foreign key  |
+| `user_id`        | integer     | not null, indexed, foreign key  |
 | `track_id`       | integer     | not null, indexed, foreign key  |
 | `created_at`     | date        | not null                        |
 | `updated_at`     | date        | not null                        | 
