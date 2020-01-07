@@ -1,7 +1,7 @@
 ## API Endpoints
 ## `session`
-* `POST /session` - sign in
-* `DELETE /session` - sign out
+* `POST /session` - log in
+* `DELETE /session` - log out
 
 ### `users`
 * `GET /api/users/:id` - returns user information for a given user
