@@ -16,7 +16,7 @@
 | column name      | data type   | details                         | 
 | -----------      | ----------- | -----------                     |  
 | `id`             | integer     | not null, unique, primary key   |
-| `track_name`     | string      | not null, indexed               |
+| `title`     | string      | not null, indexed               |
 | `artist_id`      | integer     | not null, indexed, foreign key  |
 | `created_at`     | date        | not null                        |
 | `updated_at`     | date        | not null                        | 
