@@ -19,7 +19,6 @@
 | `title`          | string      | not null, indexed               |
 | `genre`          | string      | not null, indexed               |
 | `artist_id`      | integer     | not null, indexed, foreign key  |
-| `album_id`       | integer     | not null, indexed, foreign key  |
 | `created_at`     | date        | not null                        |
 | `updated_at`     | date        | not null                        | 
 
